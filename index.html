@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Random User Generator</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-slate-100 min-h-screen flex items-center justify-center p-4">
+
+  <div class="w-full max-w-sm bg-white rounded-3xl shadow-xl p-6 main">
+    <div class="flex justify-center">
+      <img id="userImage"
+        src="https://randomuser.me/api/portraits/men/1.jpg"
+        alt="User"
+        class="w-32 h-32 rounded-full object-cover border-4 border-slate-200"
+      >
+    </div>
+
+    <div class="text-center mt-5">
+      <h2 class="text-2xl font-bold text-slate-800" id="userName">
+        John Doe
+      </h2>
+      <p class="text-slate-500 mt-1" id="userRole">
+        Frontend Developer
+      </p>
+    </div>
+
+    <div class="mt-6 space-y-4">
+
+      <div class="bg-slate-50 rounded-xl p-4">
+        <p class="text-sm text-slate-500">Email</p>
+        <p class="font-medium text-slate-800" id="userEmail">
+          john.doe@example.com
+        </p>
+      </div>
+
+      <div class="bg-slate-50 rounded-xl p-4">
+        <p class="text-sm text-slate-500">Location</p>
+        <p class="font-medium text-slate-800" id="userLocation">
+          New York, USA
+        </p>
+      </div>
+
+      <div class="bg-slate-50 rounded-xl p-4">
+        <p class="text-sm text-slate-500">Phone</p>
+        <p class="font-medium text-slate-800" id="userPhone">
+          +1 234 567 890
+        </p>
+      </div>
+
+    </div>
+
+    <button
+      class="w-full mt-6 bg-slate-900 text-white py-3 rounded-xl font-medium hover:bg-slate-800 transition"
+    >
+      Generate User
+    </button>
+  </div>
+  <script src="script.js"></script>
+
+</body>
+</html>
